@@ -10,7 +10,6 @@
 ![Storage](https://img.shields.io/badge/Storage-CSV%20Persistence-28a745)
 ![Platform](https://img.shields.io/badge/Platform-Console%20Application-orange)
 ![Status](https://img.shields.io/badge/Status-Completed%20%26%20Verified-success)
-
 ---
 
 **FitTrack** is a modular, professional Java console application developed for **CP-086 (Gym Membership and Access Management System)**. It automates manual gym record keeping, eliminates missed renewals, controls gym entry through automated access checks, and gives gym owners clear monthly financial metrics.
